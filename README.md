@@ -29,7 +29,6 @@
 
 - 🎓 **Education:** Data Science Engineering Undergraduate at **Department of Technology, Savitribai Phule Pune University (SPPU)**.
 - 🏆 **Major Honors:** **National Finalist** at the *IBM National Hackathon* & **1st Rank** at *ICE IBM Day Project Competition*.
-- 🔭 **Current Work:** Developing **CycloneSaarthi** for **Smart India Hackathon (SIH)** — a multi-task deep learning platform for tropical cyclone detection, wind-speed estimation, and rapid-intensification alerts using satellite imagery.
 - 📊 **Key Experience:** Cleaned and preprocessed large-scale image datasets for the **SPPU Guinness World Record** initiative.
 - 🛰️ **Hackathons:** Participant in *ISRO × Hack2Skill Bhartiya Antariksh Hackathon* for satellite data processing.
 - 🎯 **Looking for:** Data Science, Machine Learning, and Data Analytics Internships.
@@ -101,8 +100,6 @@
 [![Email](https://img.shields.io/badge/Email-Get_in_Touch-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shrivarad.bhagwatikar@gmail.com)
 [![Status](https://img.shields.io/badge/Status-Open_for_Internships-10B981?style=for-the-badge&logo=statuspage&logoColor=white)](mailto:shrivarad.bhagwatikar@gmail.com)
 
-<br>
 
-<sub>Designed with precision for data science & AI • Feel free to explore my repositories! ⭐</sub>
 
 </div>
