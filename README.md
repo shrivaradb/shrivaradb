@@ -2,12 +2,12 @@
 
   <!-- Header Typing Animation -->
   <a href="https://github.com/shrivaradb">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&height=50&lines=Hi+there!+%F0%9F%91%8B+I'm+Shrivarad+Bhagwatikar;IBM+National+Hackathon+Finalist+%F0%9F%8F%86;Data+Science+Engineering+%40+SPPU;Smart+India+Hackathon+%7C+CycloneSaarthi;1st+Rank+ICE+IBM+Day+Project+Competition;Machine+Learning+%7C+FastAPI+%7C+Computer+Vision+%7C+Power+BI" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&height=50&lines=Hi+there!+%F0%9F%91%8B+I'm+Shrivarad+Bhagwatikar;IBM+National+Hackathon+Finalist+%F0%9F%8F%86;Data+Science+Engineering+%40+SPPU;Smart+India+Hackathon+%7C+CycloneSaarthi;1st+Rank+ICE+IBM+Day+Project+Competition;Machine+Learning+%7C+Computer+Vision+%7C+Power+BI" alt="Typing SVG" />
   </a>
 
   <p align="center">
     <strong>Data Science Undergraduate @ Department of Technology, SPPU • 🏆 IBM National Hackathon Finalist</strong><br>
-    <em>Building machine learning pipelines, FastAPI decision-support systems & enterprise BI dashboards.</em>
+    <em>Building machine learning pipelines, computer vision systems & data-driven BI dashboards.</em>
   </p>
 
   <!-- Visitor Counter & Social Badges -->
